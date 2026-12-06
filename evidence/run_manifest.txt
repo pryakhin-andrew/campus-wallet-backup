@@ -1,0 +1,14 @@
+Student name / student ID: Pryakhin Andrey / S23068249
+RUN_ID: CWFB-PRYAKHIN-RUN01
+Git repository: https://github.com/pryakhin-andrew/campus-wallet-backup
+Commit hash: 561cd66 (code version used for the run)
+Endterm tag: endterm, endterm-pre-defense
+Host machine (OS, CPU, RAM): macOS 27.2.1, Apple M1 8 cores, 8 GB RAM
+Docker / Docker Compose version: Docker 29.8.0, Docker Compose v5.5.1
+MinIO endpoint: http://localhost:9000
+S3 bucket name: minio-bucket
+Test start/end time with timezone: 2026-12-06 13:30 to 13:40 Asia/Almaty (UTC+5)
+Integration test result: 3 passed (test_health, test_invalid_requests_fail_clearly, test_upload_backup_loss_and_restore), see pytest_output.txt
+Restore test result (hashes + cmp): file ec0c3d88-d1df-4144-b612-97313f2fa093, original, backup and restored SHA-256 = 513eb9039b79b0d567033c03705406e65f0865e3a3c2b40afe35807004938896, cmp passed, RESTORE TEST PASSED, see terminal_output.txt
+Anonymous access to MinIO object: HTTP 403
+Known limitations: one database node and one worker, no lease recovery for a crashed worker, backups in the same bucket and host as originals, MinIO and database writes are not atomic
